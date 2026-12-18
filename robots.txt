@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://osamamo9-bit.github.io/sgslogisticsegypt/sitemap.xml
